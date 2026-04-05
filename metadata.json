@@ -1,0 +1,5 @@
+{
+  "name": "SmartFlow Traffic Control",
+  "description": "Real-time urban traffic signal control system dashboard using ML predictions.",
+  "requestFramePermissions": []
+}
